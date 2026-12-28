@@ -1,5 +1,3 @@
 service_id,date,exception_type
-0_Weekday,20261225,2
-3-Sun,20261225,1
 0_Weekday,20270101,2
 3-Sun,20270101,1
